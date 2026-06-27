@@ -1,0 +1,22 @@
+ABC Technologies Pricing Guide
+
+Basic Plan
+- Price: $10/month
+- Supports up to 5 users
+- Email support
+- 10 GB cloud storage
+
+Professional Plan
+- Price: $25/month
+- Supports up to 25 users
+- Priority email support
+- 100 GB cloud storage
+- Analytics dashboard
+
+Enterprise Plan
+- Price: $50/month
+- Unlimited users
+- 24/7 Premium Support
+- Unlimited cloud storage
+- Dedicated Account Manager
+- Advanced Security Features

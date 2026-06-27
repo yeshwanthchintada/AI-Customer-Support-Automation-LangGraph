@@ -1,0 +1,13 @@
+ABC Technologies FAQ
+
+Q: How do I reset my password?
+A: Click "Forgot Password" on the login page.
+
+Q: How can I update my profile?
+A: Open Account Settings and edit your profile.
+
+Q: How do I contact support?
+A: Email support@abctech.com or use the Help Center.
+
+Q: Where can I download invoices?
+A: Billing → Invoice History.
